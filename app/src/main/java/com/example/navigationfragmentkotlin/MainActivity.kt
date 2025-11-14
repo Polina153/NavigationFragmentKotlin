@@ -1,5 +1,6 @@
 package com.example.navigationfragmentkotlin
 
+import android.content.SharedPreferences
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity

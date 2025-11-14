@@ -12,55 +12,54 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
 
 class SecondFragment : Fragment() {
+    /*
+        private lateinit var dbHelper: ArtDbHelper
+        private var currentId = 1
 
-    private lateinit var dbHelper: ArtDbHelper
-    private var currentId = 1
+        private lateinit var tvArtist: TextView
+        private lateinit var tvPainting: TextView
+        private lateinit var tvDescription: TextView
+        private lateinit var btnNext: Button
 
-    private lateinit var tvArtist: TextView
-    private lateinit var tvPainting: TextView
-    private lateinit var tvDescription: TextView
-    private lateinit var btnNext: Button
+        override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View? {
+            return inflater.inflate(R.layout.fragment_second, container, false)
+        }
 
-    override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View? {
-        return inflater.inflate(R.layout.fragment_second, container, false)
-    }
+        override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+            super.onViewCreated(view, savedInstanceState)
 
-    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        super.onViewCreated(view, savedInstanceState)
+            dbHelper = ArtDbHelper(requireContext())
 
-        dbHelper = ArtDbHelper(requireContext())
+            tvArtist = view.findViewById(R.id.tvArtist)
+            tvPainting = view.findViewById(R.id.tvPainting)
+            tvDescription = view.findViewById(R.id.tvDescription)
+            btnNext = view.findViewById(R.id.btnNext)
 
-        tvArtist = view.findViewById(R.id.tvArtist)
-        tvPainting = view.findViewById(R.id.tvPainting)
-        tvDescription = view.findViewById(R.id.tvDescription)
-        btnNext = view.findViewById(R.id.btnNext)
+            // Загрузка шрифта из assets
+            val tf = Typeface.createFromAsset(requireActivity().assets, "1968odyssey3Dital.ttf")
+            tvArtist.typeface = tf
+            tvPainting.typeface = tf
+            tvDescription.typeface = tf
 
-        // Загрузка шрифта из assets
-        val tf = Typeface.createFromAsset(requireActivity().assets, "1968odyssey3Dital.ttf")
-        tvArtist.typeface = tf
-        tvPainting.typeface = tf
-        tvDescription.typeface = tf
-
-        showArtwork(currentId)
-
-        btnNext.setOnClickListener {
-            currentId++
-            if (currentId > 5) currentId = 1
             showArtwork(currentId)
-        }
-    }
 
-    private fun showArtwork(id: Int) {
-        val artwork = dbHelper.getArtworkById(id)
-        artwork?.let {
-            tvArtist.text = "Artist: ${it.artistName}"
-            tvPainting.text = "Painting: ${it.paintingName}"
-            tvDescription.text = "Description: ${it.description}"
+            btnNext.setOnClickListener {
+                currentId++
+                if (currentId > 5) currentId = 1
+                showArtwork(currentId)
+            }
         }
-    }
-}
-/*
- private lateinit var db: AppDatabase
+
+        private fun showArtwork(id: Int) {
+            val artwork = dbHelper.getArtworkById(id)
+            artwork?.let {
+                tvArtist.text = "Artist: ${it.artistName}"
+                tvPainting.text = "Painting: ${it.paintingName}"
+                tvDescription.text = "Description: ${it.description}"
+            }
+        }
+    }*/
+    private lateinit var db: AppDatabase
 
     private var currentId = 1
 
@@ -117,4 +116,4 @@ class SecondFragment : Fragment() {
             tvDescription.text = "Description: ${it.description}"
         }
     }
-}*/
+}

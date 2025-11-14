@@ -1,13 +1,13 @@
 package com.example.navigationfragmentkotlin
 
-/*import android.content.Context
+import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [ArtistArtwork::class], version = 1)*/
-abstract class AppDatabase /*: RoomDatabase()*/ {
-   /* abstract fun artworkDao(): ArtworkDao
+@Database(entities = [ArtistArtwork::class], version = 1)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun artworkDao(): ArtworkDao
 
     companion object {
         @Volatile
@@ -26,5 +26,5 @@ abstract class AppDatabase /*: RoomDatabase()*/ {
                 instance
             }
         }
-    }*/
+    }
 }
